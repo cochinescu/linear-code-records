@@ -14,6 +14,8 @@ This repository holds generator matrices of nine linear codes, each in its own f
 
 The README.md of each folder gives the construction, the bounds listed at codetables.de with the time the table was read, and the checks.
 
+On 2026-12-11 code marks were put around the formulas in the README.md files of the eight folders added in November 2026, so that GitHub displays them correctly; no word or number was changed. In these eight folders README.md, construction.json and MANIFEST.json therefore differ from the files of the same name in the Zenodo records.
+
 ## Verification
 
 In a folder, run make and then python3 verify.py --release. This repeats the two exact computations of the minimum distance, by mindist and by SageMath, and compares every file listed in MANIFEST.json with its SHA-256 value there. SageMath is not included: it must be installed, and verify.py finds it through the environment variable SAGE_BIN or as sage on the PATH.
